@@ -4,14 +4,14 @@
 
 <img width="746" height="655" alt="image" src="https://github.com/user-attachments/assets/3bf4a832-a70a-4bc3-92a4-177b57c64b20" />
 
-# structuror
+# structuror ```bash
   ____  _____ ____  _   _  ____ _____ _   _ ____   ___  ____  
  / ___||_   _|  _ \| | | |/ ___|_   _| | | |  _ \ / _ \|  _ \ 
  \___ \  | | | |_) | | | | |     | | | | | | |_) | | | | |_) |
   ___) | | | |  _ <| |_| | |___  | | | |_| |  _ <| |_| |  _ < 
  |____/  |_| |_| \_\\___/ \____| |_|  \___/|_| \_\\___/|_| \_\
                                                               
-           -- by Morgan PIERREFEU --     
+           -- by Morgan PIERREFEU --     ```
 # STRUCTUROR  
 **High-Precision Directory Reconnaissance Tool**
 
